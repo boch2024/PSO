@@ -58,7 +58,7 @@ Iter   1 | x = [2.0, 2.651, -0.573] | gbest = 2.0000 | f(gbest) = 4.0000
 x = 2.00002, f(x) = 4.00000
 ```
 
-![Capture de l'exécution](<img width="1372" height="221" alt="image" src="https://github.com/user-attachments/assets/f1531209-43e4-47b0-bbaa-3f3036fd604e" />
+(<img width="1372" height="221" alt="image" src="https://github.com/user-attachments/assets/f1531209-43e4-47b0-bbaa-3f3036fd604e" />
 )
 
 - La première partie correspond à la question 1 de l'exercice : départ avec x = [2, 4, -1] et des vitesses nulles.
